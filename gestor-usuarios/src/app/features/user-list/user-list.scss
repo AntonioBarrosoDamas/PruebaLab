@@ -1,0 +1,117 @@
+.home-container {
+  text-align: center;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #091d8d, #7caed6);
+  color: rgb(0, 0, 0);
+  min-height: 100vh;
+}
+
+/* Títulos */
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Barra de búsqueda y botón */
+.controls {
+  margin-bottom: 1.5rem;
+}
+
+.controls input {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  margin-right: 1rem;
+}
+
+.controls .btn {
+  background: #fff;
+  color: #091d8d;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.controls .btn:hover {
+  background: #f1f1f1;
+}
+
+.status {
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.user-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 600px;
+}
+
+.user-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(7, 151, 235, 0.87);
+  margin: 0.5rem 0;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+}
+
+.user-list img {
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  margin-right: 1rem;
+}
+
+.user-list .info {
+  flex-grow: 1;
+  text-align: left;
+}
+
+.user-list .name {
+  font-weight: bold;
+}
+
+.user-list .email {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.actions button {
+  margin-left: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  background: #fff;
+  color: #091d8d;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.actions button:hover {
+  background: #f1f1f1;
+}
+
+.pager {
+  margin-top: 1.5rem;
+}
+
+.pager button {
+  margin: 0 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  background: #fff;
+  color: #091d8d;
+  cursor: pointer;
+}
+
+.pager span {
+  font-weight: bold;
+  margin: 0 0.5rem;
+}

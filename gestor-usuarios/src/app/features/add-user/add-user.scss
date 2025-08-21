@@ -1,0 +1,62 @@
+.add-user-card {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7caed6, #091d8d);
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.add-user-card h2 {
+  margin-bottom: 1.5rem;
+}
+
+.add-user-card label {
+  display: block;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.add-user-card input {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: none;
+  margin-top: 0.25rem;
+  font-size: 1rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn.create {
+  background: #ffcc00;
+  color: #091d8d;
+}
+
+.btn.create:hover {
+  background: #ffdd33;
+}
+
+.btn.cancel {
+  background: rgba(0,0,0,0.3);
+  color: white;
+}
+
+.btn.cancel:hover {
+  background: rgba(0,0,0,0.5);
+}
