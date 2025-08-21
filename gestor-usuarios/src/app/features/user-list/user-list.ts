@@ -23,7 +23,6 @@ import { EvenHighlightDirective } from '../../components/directives-attribute/ev
       </div>
 
       <div *ngIf="loading">Cargando usuarios...</div>
-      <div *ngIf="users.length === 0">No hay usuarios.</div>
 
       <ul class="user-list">
         <ng-container *ngIf="(users | filterUsers:filterText).length > 0; else noUsers">
@@ -37,7 +36,7 @@ import { EvenHighlightDirective } from '../../components/directives-attribute/ev
             <div class="id">ID: {{ user.id }}</div>
           </div>
           <div class="actions">
-            <button [routerLink]="['/users', user.id]">Detalle</button>
+            <button [routerLink]="['/users', user.id]">Detalles</button>
             <button (click)="onDelete(user)">Eliminar</button>
           </div>
         </li>
@@ -61,13 +60,13 @@ export class UserList implements OnInit {
   page = 1;
   pageSize = 5;
 
-  constructor(private userSvc: UserService) {}
+  constructor(private userService: UserService) {}
 
   ngOnInit(): void { this.load(); }
 
   load(): void {
     this.loading = true;
-    this.userSvc.getUsers().subscribe({
+    this.userService.getUsers().subscribe({
       next: users => { this.users = users; this.loading = false; },
       error: err => { console.error(err); this.loading = false; }
     });
@@ -81,7 +80,7 @@ export class UserList implements OnInit {
   onDelete(user: User) {
     if (!user.id) return;
     if (!confirm(`¿Eliminar a ${user.name}?`)) return;
-    this.userSvc.deleteUser(user.id).subscribe({
+    this.userService.deleteUser(user.id).subscribe({
       next: () => {
         this.users = this.users.filter(u => u.id !== user.id);
         alert('Usuario eliminado (simulado).');
